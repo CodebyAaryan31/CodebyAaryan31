@@ -20,58 +20,12 @@
 ---
 
 <!-- =========================================================
-     ARYAN'S DEVELOPER WORKSPACE (Editable Split-Layout Section)
-     Left:  ./assets/workspace-editor.svg (VS Code-style editor)
-     Right: Developer Terminal (edit commands/output below)
+     AARYAN PATIDAR — UNIFIED DIGITAL SIGNATURE (Editable SVG)
+     Asset: ./assets/signature-hero.svg
      ========================================================= -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle" width="440">
-      <img src="./assets/workspace-editor.svg" width="420" alt="Aaryan's Code Workspace (aaryan.dev.py)" />
-    </td>
-    <td valign="middle" width="460">
-
-```bash
-AARYAN_PATIDAR@GITHUB — ~/workspace
-----------------------------------------
-
-$ whoami
-Aaryan Patidar
-2nd Year B.Tech CSE | AI & Data Science
-
-$ currently_learning
-• Python
-• C++
-• Data Structures & Algorithms
-
-$ familiar_with
-• C  • HTML  • CSS  • JavaScript
-
-$ exploring
-• Artificial Intelligence
-• Machine Learning
-• Data Science
-
-$ development
-• Programming Projects
-• Software Development
-• Web Development
-
-$ tools
-• Git  • GitHub  • VS Code
-
-$ objective
-Build strong fundamentals.
-Create practical projects.
-Become internship-ready.
-
-$ echo $MINDSET
-"BUILD. LEARN. REPEAT."  █
-```
-
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/signature-hero.svg" width="100%" alt="Aaryan Patidar — Digital Signature" />
+</p>
 
 ---
 
