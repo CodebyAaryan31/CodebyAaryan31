@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.5">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="8 5" stroke-opacity="0.6">
+    <animateTransform attributeName="transform" type="rotate" from="360 32 32" to="0 32 32" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M32 14l15.6 9v18L32 50 16.4 41V23L32 14z" fill="#00599C"/>
+  <path d="M32 14l15.6 9v18L32 32V14z" fill="#004482" opacity="0.6"/>
+  <path d="M34.6 35.6a7 7 0 1 1 0-7.2l-3.1 1.8a3.4 3.4 0 1 0 0 3.6l3.1 1.8z" fill="#FFFFFF"/>
+  <g fill="#38BDF8">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="1.8s" repeatCount="indefinite"/>
+    <path d="M37 31h4v2h-4zm1-1h2v4h-2z"/>
+    <path d="M42.5 31h4v2h-4zm1-1h2v4h-2z"/>
+  </g>
+</svg>

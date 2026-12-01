@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.5">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 32 33" to="360 32 33" dur="14s" repeatCount="indefinite"/>
+    <!-- Top Red Ring -->
+    <path d="M32 14a9 9 0 1 0 7.8 13.5L35.5 25a4 4 0 1 1-7 0l-4.3 2.5A9 9 0 0 0 32 14z" fill="#FF3B30">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <!-- Bottom-Left Green Ring -->
+    <path d="M21 31a9 9 0 1 0 7.8 13.5L24.5 42a4 4 0 1 1-7 0l-4.3 2.5A9 9 0 0 0 21 31z" fill="#34C759">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" begin="0.65s" repeatCount="indefinite"/>
+    </path>
+    <!-- Bottom-Right Blue Ring -->
+    <path d="M43 31a9 9 0 1 0 7.8 13.5L46.5 42a4 4 0 1 1-7 0l-4.3 2.5A9 9 0 0 0 43 31z" fill="#007AFF">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" begin="1.3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.5" stroke-opacity="0.5">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="none" stroke="#38BDF8" stroke-width="2.2">
+    <ellipse cx="32" cy="21" rx="14" ry="5" fill="#0284C7" fill-opacity="0.35">
+      <animate attributeName="fill-opacity" values="0.25;0.6;0.25" dur="2.4s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M18 21v22c0 2.8 6.3 5 14 5s14-2.2 14-5V21"/>
+    <path d="M18 28.5c0 2.8 6.3 5 14 5s14-2.2 14-5">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M18 36c0 2.8 6.3 5 14 5s14-2.2 14-5">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

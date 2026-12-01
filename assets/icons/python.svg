@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pyBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#387EB8"/>
+      <stop offset="100%" stop-color="#366994"/>
+    </linearGradient>
+    <linearGradient id="pyYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE052"/>
+      <stop offset="100%" stop-color="#FFC331"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#387EB8" stroke-width="1.5" stroke-opacity="0.5">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" dur="2.8s" repeatCount="indefinite"/>
+    <path d="M31.8 14c-8.5 0-8 3.7-8 3.7l.01 3.83h8.14v1.15H20.6S15 22.04 15 30.88c0 8.84 4.88 8.53 4.88 8.53h2.91v-4.1s-.16-4.88 4.8-4.88h8.26s4.64.07 4.64-4.48v-7.53S41.2 14 31.8 14zm-4.58 2.55a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z" fill="url(#pyBlue)"/>
+    <path d="M32.2 50c8.5 0 8-3.7 8-3.7l-.01-3.83h-8.14v-1.15H43.4S49 41.96 49 33.12c0-8.84-4.88-8.53-4.88-8.53h-2.91v4.1s.16 4.88-4.8 4.88h-8.26s-4.64-.07-4.64 4.48v7.53S22.8 50 32.2 50zm4.58-2.55a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="url(#pyYellow)"/>
+  </g>
+</svg>
