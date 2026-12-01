@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="100%" height="270">
+  <defs>
+    <clipPath id="mazeClipL">
+      <rect x="0" y="0" width="880" height="270" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mazeClipL)">
+    <!-- Light Arcade Background -->
+    <rect width="880" height="270" fill="#F8FAFC"/>
+    <rect x="1" y="1" width="878" height="268" rx="12" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+
+    <!-- Top Arcade HUD -->
+    <g font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">
+      <text x="24" y="28" fill="#D97706">1UP</text>
+      <text x="64" y="28" fill="#0F172A">CODEBYAARYAN31</text>
+      <text x="440" y="28" text-anchor="middle" fill="#2563EB">AARYAN PATIDAR — ARCADE MAZE</text>
+      <text x="856" y="28" text-anchor="end" fill="#475569">LVL 02 • AI &amp; DS</text>
+    </g>
+
+    <!-- Maze Walls -->
+    <g fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+      <rect x="20" y="44" width="840" height="206" rx="8"/>
+      <path d="M 80 80 H 190 V 110 H 80 Z"/>
+      <path d="M 240 80 H 360"/>
+      <path d="M 440 44 V 95"/>
+      <path d="M 520 80 H 640"/>
+      <path d="M 690 80 H 800 V 110 H 690 Z"/>
+      <path d="M 80 185 H 210"/>
+      <path d="M 270 155 H 390 V 195 H 270 Z"/>
+      <path d="M 490 155 H 610 V 195 H 490 Z"/>
+      <path d="M 670 185 H 800"/>
+    </g>
+
+    <!-- Pellets -->
+    <g fill="#F59E0B" opacity="0.75">
+      <circle cx="52" cy="64" r="2.5"/><circle cx="100" cy="64" r="2.5"/><circle cx="148" cy="64" r="2.5"/>
+      <circle cx="196" cy="64" r="2.5"/><circle cx="244" cy="64" r="2.5"/><circle cx="292" cy="64" r="2.5"/>
+      <circle cx="340" cy="64" r="2.5"/><circle cx="388" cy="64" r="2.5"/><circle cx="484" cy="64" r="2.5"/>
+      <circle cx="532" cy="64" r="2.5"/><circle cx="580" cy="64" r="2.5"/><circle cx="628" cy="64" r="2.5"/>
+      <circle cx="676" cy="64" r="2.5"/><circle cx="724" cy="64" r="2.5"/><circle cx="772" cy="64" r="2.5"/>
+      <circle cx="52" cy="222" r="2.5"/><circle cx="110" cy="222" r="2.5"/><circle cx="170" cy="222" r="2.5"/>
+      <circle cx="230" cy="222" r="2.5"/><circle cx="290" cy="222" r="2.5"/><circle cx="350" cy="222" r="2.5"/>
+      <circle cx="410" cy="222" r="2.5"/><circle cx="470" cy="222" r="2.5"/><circle cx="530" cy="222" r="2.5"/>
+      <circle cx="590" cy="222" r="2.5"/><circle cx="650" cy="222" r="2.5"/><circle cx="710" cy="222" r="2.5"/>
+      <circle cx="770" cy="222" r="2.5"/>
+    </g>
+
+    <!-- Power Pellets -->
+    <circle cx="52" cy="96" r="6" fill="#EAB308">
+      <animate attributeName="r" values="5;7.5;5" dur="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="828" cy="96" r="6" fill="#EAB308">
+      <animate attributeName="r" values="5;7.5;5" dur="1.1s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Chomper -->
+    <g transform="translate(80, 132)">
+      <animateTransform attributeName="transform" type="translate" values="50,132; 810,132; 50,132" dur="11s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="13" fill="#EAB308"/>
+      <path d="M0,0 L14,-8 L14,8 Z" fill="#F8FAFC">
+        <animate attributeName="d" values="M0,0 L14,-9 L14,9 Z; M0,0 L14,-1 L14,1 Z; M0,0 L14,-9 L14,9 Z" dur="0.35s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Ghosts -->
+    <g transform="translate(590, 132)">
+      <animateTransform attributeName="transform" type="translate" values="560,132; 740,132; 560,132" dur="8s" repeatCount="indefinite"/>
+      <path d="M-11,10 V-2 A11,11 0 0 1 11,-2 V10 L7,6 L3,10 L0,6 L-3,10 L-7,6 Z" fill="#EF4444"/>
+      <circle cx="-4" cy="-3" r="3" fill="#FFFFFF"/><circle cx="4" cy="-3" r="3" fill="#FFFFFF"/>
+      <circle cx="-3" cy="-3" r="1.5" fill="#1D4ED8"/><circle cx="5" cy="-3" r="1.5" fill="#1D4ED8"/>
+    </g>
+    <g transform="translate(650, 132)">
+      <animateTransform attributeName="transform" type="translate" values="610,132; 790,132; 610,132" dur="8s" repeatCount="indefinite"/>
+      <path d="M-11,10 V-2 A11,11 0 0 1 11,-2 V10 L7,6 L3,10 L0,6 L-3,10 L-7,6 Z" fill="#0EA5E9"/>
+      <circle cx="-4" cy="-3" r="3" fill="#FFFFFF"/><circle cx="4" cy="-3" r="3" fill="#FFFFFF"/>
+      <circle cx="-3" cy="-3" r="1.5" fill="#1D4ED8"/><circle cx="5" cy="-3" r="1.5" fill="#1D4ED8"/>
+    </g>
+
+    <text x="440" y="240" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="11" fill="#475569">
+      LEARNING BY BUILDING • PYTHON • C++ • DSA • AI &amp; DATA SCIENCE
+    </text>
+  </g>
+</svg>

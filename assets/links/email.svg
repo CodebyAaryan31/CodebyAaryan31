@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 28" width="240" height="28">
+  <rect x="0.5" y="0.5" width="239" height="27" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <path d="M12 8.5l8 5.2 8-5.2V8a1 1 0 0 0-1-1H13a1 1 0 0 0-1 1v.5zm0 2.1V19a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8.4l-7.5 4.9a1 1 0 0 1-1.1 0L12 10.6z" fill="#FACC15"/>
+  <text x="36" y="18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, monospace" font-size="12" font-weight="600" fill="#E6EDF3">aaryanpatidar31@gmail.com</text>
+</svg>

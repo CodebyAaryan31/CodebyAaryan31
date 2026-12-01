@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="100%" height="230">
+  <rect width="880" height="230" rx="12" fill="#090D16" stroke="#1E3A8A" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="28" y="34" font-family="'Fira Code', Consolas, monospace" font-size="13" font-weight="700" fill="#FACC15">HIGH SCORES &amp; FEATURED QUESTS</text>
+  <text x="852" y="34" text-anchor="end" font-family="'Fira Code', Consolas, monospace" font-size="11.5" fill="#38BDF8">PLAYER: @CODEBYAARYAN31</text>
+  <line x1="28" y1="48" x2="852" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Left Column: Featured Repos (The Ghosts) -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="12">
+    <text x="28" y="74" fill="#94A3B8" font-size="11">FEATURED REPOSITORIES</text>
+
+    <circle cx="36" cy="98" r="5" fill="#EF4444"/>
+    <text x="52" y="102" fill="#F8FAFC" font-weight="600">CodeArena</text>
+    <text x="290" y="102" fill="#64748B">TypeScript</text>
+
+    <circle cx="36" cy="126" r="5" fill="#38BDF8"/>
+    <text x="52" y="130" fill="#F8FAFC" font-weight="600">Face_Attendence_System</text>
+    <text x="290" y="130" fill="#64748B">Python • OpenCV</text>
+
+    <circle cx="36" cy="154" r="5" fill="#F472B6"/>
+    <text x="52" y="158" fill="#F8FAFC" font-weight="600">Maze-Path-Finding-System</text>
+    <text x="290" y="158" fill="#64748B">C • BFS/DFS</text>
+
+    <circle cx="36" cy="182" r="5" fill="#FB923C"/>
+    <text x="52" y="186" fill="#F8FAFC" font-weight="600">Outpatient-Dosage-Calc</text>
+    <text x="290" y="186" fill="#64748B">C++ • OOP</text>
+  </g>
+
+  <line x1="455" y1="60" x2="455" y2="205" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Right Column: Player Stats & Bonus Items -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="12">
+    <text x="480" y="74" fill="#94A3B8" font-size="11">PLAYER STATUS</text>
+    <text x="480" y="102" fill="#E2E8F0">Degree     <tspan fill="#38BDF8">B.Tech CSE (AI &amp; DS)</tspan></text>
+    <text x="480" y="126" fill="#E2E8F0">Year       <tspan fill="#FACC15">2nd Year</tspan></text>
+    <text x="480" y="150" fill="#E2E8F0">Public     <tspan fill="#34D399">4 Repositories</tspan></text>
+    <text x="480" y="174" fill="#E2E8F0">Focus      <tspan fill="#A78BFA">Python • C++ • DSA • AI/ML</tspan></text>
+    <text x="480" y="198" fill="#64748B">Bonus      Python · C++ · C · TS · HTML · CSS</text>
+  </g>
+</svg>
