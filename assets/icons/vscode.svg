@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#007ACC" stroke-width="1.5" stroke-opacity="0.5">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+  </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" dur="2.7s" repeatCount="indefinite"/>
+    <path d="M43.2 15.2l-18.8 17.1-7.8-5.9-3.6 1.8v7.6l3.6 1.8 7.8-5.9 18.8 17.1 7.8-3.8V19l-7.8-3.8zm0 10.6v12.4L34.4 32l8.8-6.2z" fill="#007ACC"/>
+    <path d="M43.2 15.2L51 19v26l-7.8 3.8V15.2z" fill="#38BDF8" opacity="0.85"/>
+  </g>
+</svg>

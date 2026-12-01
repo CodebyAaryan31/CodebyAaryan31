@@ -40,7 +40,69 @@ I believe the best way to learn is by building, breaking things, and figuring ou
 
 </details>
 
-**Power-ups:** Python · C++ · C · TypeScript · HTML · CSS
+**Power-ups:** Python · C · C++ · HTML · CSS · JavaScript
+
+---
+
+<h2 align="center">Tech Stack</h2>
+
+<h4 align="center">Languages</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="./assets/icons/python.svg" width="58" height="58" alt="Python" />
+      <br><b>Python</b>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/icons/c.svg" width="58" height="58" alt="C" />
+      <br><b>C</b>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/icons/cpp.svg" width="58" height="58" alt="C++" />
+      <br><b>C++</b>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/icons/html.svg" width="58" height="58" alt="HTML" />
+      <br><b>HTML</b>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/icons/css.svg" width="58" height="58" alt="CSS" />
+      <br><b>CSS</b>
+    </td>
+    <td align="center" width="110">
+      <img src="./assets/icons/javascript.svg" width="58" height="58" alt="JavaScript" />
+      <br><b>JavaScript</b>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h4 align="center">Tools</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="./assets/icons/figma.svg" width="58" height="58" alt="Figma" />
+      <br><b>Figma</b>
+    </td>
+    <td align="center" width="120">
+      <img src="./assets/icons/github.svg" width="58" height="58" alt="GitHub" />
+      <br><b>GitHub</b>
+    </td>
+    <td align="center" width="120">
+      <img src="./assets/icons/vscode.svg" width="58" height="58" alt="VS Code" />
+      <br><b>VS Code</b>
+    </td>
+    <td align="center" width="120">
+      <img src="./assets/icons/git.svg" width="58" height="58" alt="Git" />
+      <br><b>Git</b>
+    </td>
+  </tr>
+</table>
+
+<br>
 
 <p align="center">
 <picture>
