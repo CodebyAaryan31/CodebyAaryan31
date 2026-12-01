@@ -19,39 +19,54 @@
 
 ---
 
-<!-- Aligned Coder Visual & Neofetch Terminal -->
+<!-- =========================================================
+     ARYAN'S DEVELOPER WORKSPACE (Editable Split-Layout Section)
+     Left:  ./assets/workspace-editor.svg (VS Code-style editor)
+     Right: Developer Terminal (edit commands/output below)
+     ========================================================= -->
 <table align="center">
   <tr>
-    <td align="center" valign="middle" width="360">
-      <img src="./assets/coder-vibes.svg" width="340" alt="Aaryan's Coding & AI Workspace" />
+    <td align="center" valign="middle" width="440">
+      <img src="./assets/workspace-editor.svg" width="420" alt="Aaryan's Code Workspace (aaryan.dev.py)" />
     </td>
-    <td valign="middle" width="520">
+    <td valign="middle" width="460">
 
-```text
-CodebyAaryan31@github
--------------------------
-OS: Windows 11
-Host: B.Tech 2nd Year — AI & Data Science
-Kernel: Building AI, CV & Systems projects
-Uptime: Learning & shipping code daily
-Shell: PowerShell / Bash
-Editor: VS Code
+```bash
+AARYAN_PATIDAR@GITHUB — ~/workspace
+----------------------------------------
 
-Name: Aaryan Patidar
-Role: B.Tech AI & DS Student | Software & CV Developer
-Focus: Computer Vision • Data Science • DSA • Systems
+$ whoami
+Aaryan Patidar
+2nd Year B.Tech CSE | AI & Data Science
 
-Languages:
-  Python • C • C++ • TypeScript • SQL
+$ currently_learning
+• Python
+• C++
+• Data Structures & Algorithms
 
-AI & Computer Vision:
-  OpenCV • NumPy • Pandas • Scikit-learn
+$ familiar_with
+• C  • HTML  • CSS  • JavaScript
 
-App & Web:
-  PySide6 • React • Vite • HTML • CSS
+$ exploring
+• Artificial Intelligence
+• Machine Learning
+• Data Science
 
-Databases & Tools:
-  SQLite • Git • GitHub • VS Code • Postman
+$ development
+• Programming Projects
+• Software Development
+• Web Development
+
+$ tools
+• Git  • GitHub  • VS Code
+
+$ objective
+Build strong fundamentals.
+Create practical projects.
+Become internship-ready.
+
+$ echo $MINDSET
+"BUILD. LEARN. REPEAT."  █
 ```
 
     </td>
