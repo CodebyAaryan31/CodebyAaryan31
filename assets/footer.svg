@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="100%" height="70">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,30 Q250,0 500,30 T1000,30 L1000,70 L0,70 Z" fill="url(#footGrad)" opacity="0.85">
+    <animate attributeName="d" values="M0,30 Q250,0 500,30 T1000,30 L1000,70 L0,70 Z; M0,25 Q250,55 500,25 T1000,25 L1000,70 L0,70 Z; M0,30 Q250,0 500,30 T1000,30 L1000,70 L0,70 Z" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <text x="500" y="52" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" opacity="0.92">
+    Thanks for visiting! • Built by Aaryan Patidar (@CodebyAaryan31)
+  </text>
+</svg>

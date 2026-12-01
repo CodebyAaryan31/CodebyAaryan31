@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 380" width="340" height="380">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="6" y="6" width="328" height="368" rx="16" fill="url(#panelBg)" stroke="url(#accentGrad)" stroke-width="1.6" stroke-opacity="0.75"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.6">
+    <line x1="6" y1="70" x2="334" y2="70"/>
+    <line x1="6" y1="140" x2="334" y2="140"/>
+    <line x1="6" y1="210" x2="334" y2="210"/>
+    <line x1="6" y1="280" x2="334" y2="280"/>
+    <line x1="85" y1="42" x2="85" y2="374"/>
+    <line x1="170" y1="42" x2="170" y2="374"/>
+    <line x1="255" y1="42" x2="255" y2="374"/>
+  </g>
+
+  <!-- Window Top Bar -->
+  <rect x="6" y="6" width="328" height="36" rx="16" fill="#1E293B"/>
+  <rect x="6" y="24" width="328" height="18" fill="#1E293B"/>
+  <circle cx="26" cy="24" r="5" fill="#EF4444"/>
+  <circle cx="44" cy="24" r="5" fill="#F59E0B"/>
+  <circle cx="62" cy="24" r="5" fill="#10B981"/>
+  <text x="170" y="28" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="11.5" fill="#94A3B8">aaryan_ai_workspace.py</text>
+
+  <!-- Animated Code Lines -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="12">
+    <text x="22" y="66" fill="#C084FC">import <tspan fill="#38BDF8">cv2</tspan>, <tspan fill="#38BDF8">numpy</tspan> as <tspan fill="#F8FAFC">np</tspan></text>
+    <text x="22" y="86" fill="#C084FC">from <tspan fill="#38BDF8">core</tspan> import <tspan fill="#34D399">VisionEngine</tspan></text>
+
+    <text x="22" y="114" fill="#64748B"># Initialize AI &amp; CV Pipeline</text>
+    <text x="22" y="134" fill="#F8FAFC">model = <tspan fill="#FBBF24">VisionEngine</tspan>(<tspan fill="#A78BFA">"btech_aids"</tspan>)</text>
+    <text x="22" y="154" fill="#F8FAFC">model.<tspan fill="#38BDF8">train</tspan>(focus=<tspan fill="#34D399">"DSA + CV"</tspan>)</text>
+
+    <text x="22" y="182" fill="#C084FC">while <tspan fill="#34D399">True</tspan>:</text>
+    <text x="36" y="202" fill="#F8FAFC">code.<tspan fill="#38BDF8">build</tspan>() &amp;&amp; <tspan fill="#FBBF24">ship</tspan>()</text>
+  </g>
+
+  <!-- Blinking Cursor -->
+  <rect x="218" y="191" width="7" height="14" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Holographic AI / Computer Vision HUD -->
+  <g transform="translate(170, 278)">
+    <!-- Outer Rotating Ring -->
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Inner Counter-Rotating Ring -->
+    <circle cx="0" cy="0" r="33" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Pulsing Core -->
+    <circle cx="0" cy="0" r="14" fill="#6366F1" fill-opacity="0.3" stroke="#C084FC" stroke-width="1.5" filter="url(#glow)">
+      <animate attributeName="r" values="12;16;12" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Code Brackets in Core -->
+    <text x="0" y="5" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="14" font-weight="700" fill="#F8FAFC">&lt;/&gt;</text>
+
+    <!-- Corner Detection Reticles (CV vibes) -->
+    <g stroke="#34D399" stroke-width="2" fill="none" opacity="0.85">
+      <path d="M-58,-44 L-58,-56 L-46,-56"/>
+      <path d="M46,-56 L58,-56 L58,-44"/>
+      <path d="M-58,44 L-58,56 L-46,56"/>
+      <path d="M46,56 L58,56 L58,44"/>
+    </g>
+  </g>
+
+  <!-- Bottom Status Bar -->
+  <rect x="6" y="344" width="328" height="30" rx="14" fill="#1E293B"/>
+  <rect x="6" y="344" width="328" height="12" fill="#1E293B"/>
+  <circle cx="24" cy="359" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="363" font-family="'Fira Code', Consolas, monospace" font-size="10.5" fill="#CBD5E1">STATUS: BUILDING • PYTHON / C++ / OPENCV</text>
+</svg>
