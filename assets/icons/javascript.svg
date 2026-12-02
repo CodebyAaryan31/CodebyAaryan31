@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F172A" stroke="#F7DF1E" stroke-width="1.5" stroke-opacity="0.5">
-    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="3s" begin="0.8s" repeatCount="indefinite"/>
-  </rect>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" dur="2.6s" repeatCount="indefinite"/>
-    <rect x="15" y="15" width="34" height="34" rx="6" fill="#F7DF1E"/>
-    <text x="34" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="18" fill="#0F172A">JS</text>
-  </g>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0D1117" stroke="#F7DF1E" stroke-width="1.5" stroke-opacity="0.55"/>
+  <!-- Animated { } curly braces -->
+  <text x="11" y="38" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#FDE047" opacity="0.45">{
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </text>
+  <text x="45" y="38" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#FDE047" opacity="0.45">}
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1s" repeatCount="indefinite"/>
+  </text>
+  <rect x="19" y="19" width="26" height="26" rx="5" fill="#F7DF1E"/>
+  <text x="34" y="41" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="14.5" fill="#0D1117">JS</text>
 </svg>

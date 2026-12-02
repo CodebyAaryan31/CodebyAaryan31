@@ -1,22 +1,29 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
-  <img alt="CodebyAaryan31: Learning by building. Exploring technology one project at a time. An arcade maze with pellets and ghosts representing featured repositories." src="./assets/pacman-hero-light.svg" width="100%">
+  <img alt="CodebyAaryan31: Aaryan Patidar's GitHub arcade maze." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>CodebyAaryan31</b> · Aaryan Patidar · Learning by building. Exploring technology one project at a time.</p>
-<p align="center"><a href="mailto:aaryanpatidar31@gmail.com"><img src="./assets/links/email.svg" alt="aaryanpatidar31@gmail.com" height="28"></a></p>
+<p align="center">
+  <b>CodebyAaryan31</b> · Aaryan Patidar · 2nd-Year B.Tech CSE (AI &amp; Data Science)
+</p>
+<p align="center">
+  <a href="mailto:aaryanpatidar31@gmail.com">
+    <img src="./assets/links/email.svg" alt="aaryanpatidar31@gmail.com" height="28">
+  </a>
+</p>
 
-**Player 1.** Hey! I'm Aaryan, a 2nd-year B.Tech Computer Science student specializing in Artificial Intelligence & Data Science.
+---
 
-I enjoy writing code, solving problems, and building projects that help me understand how technology works. Currently, I'm strengthening my foundations in Python, C++, and Data Structures & Algorithms while exploring AI, Machine Learning, and software development.
+```text
+$ whoami
+Aaryan Patidar — 2nd-year B.Tech CSE (AI & Data Science) student.
+```
 
-I believe the best way to learn is by building, breaking things, and figuring out how to make them better.
+I like writing code to see how things work under the hood—mostly **Python**, **C**, and **C++** right now, alongside **Data Structures & Algorithms**. Outside coursework, I'm experimenting with AI/ML concepts and building small projects from scratch.
 
-**Currently learning. Constantly building. Always curious.**
-
-**Now playing:** Building programming projects and strengthening my Python, C++ and DSA fundamentals.
+**Currently working on:** DSA problem solving in C++/Python and building practical student projects.
 
 #### Scoreboard
 
@@ -28,19 +35,14 @@ I believe the best way to learn is by building, breaking things, and figuring ou
 </p>
 
 <details>
-<summary><sub>How to read the board</sub></summary>
+<summary><sub>Featured Repositories &amp; Board Guide</sub></summary>
 
-- **The maze:** an arcade board inspired by the GitHub contribution calendar, with pellets along the lanes.
-- **Power pellets** mark busy coding days where the chomper powers up.
-- **The ghosts** represent featured repositories (`CodeArena`, `Face_Attendence_System`, `Maze-Path-Finding-System`, `Outpatient-Dosage-Calculator`).
-- **HUD:** displays your handle, level (`B.Tech 2nd Year — AI & DS`), and core focus.
-- **High scores** highlight your featured repositories and active languages.
-
-<sub>Artwork: original animated SVG, theme-aware (dark &amp; light). Motion stops if your system asks for reduced motion.</sub>
+- [**CodeArena**](https://github.com/CodebyAaryan31/CodeArena) — Automated coding assessment &amp; real-time grading engine (`TypeScript`)
+- [**Face_Attendence_System**](https://github.com/CodebyAaryan31/Face_Attendence_System) — Offline biometric attendance desktop app (`Python`, `OpenCV`, `SQLite3`)
+- [**Maze-Path-Finding-System**](https://github.com/CodebyAaryan31/Maze-Path-Finding-System) — Terminal maze solver comparing BFS &amp; DFS (`C`)
+- [**Outpatient-Dosage-Calculator**](https://github.com/CodebyAaryan31/Outpatient-Dosage-Calculator) — Terminal prescription dosage calculator (`C++`, `OOP`)
 
 </details>
-
-**Power-ups:** Python · C · C++ · HTML · CSS · JavaScript
 
 ---
 
